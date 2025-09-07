@@ -1,0 +1,11 @@
+/* Admin layout */
+.admin-wrapper { min-height: 100vh; }
+.admin-sidebar { min-height: 100vh; background: #111827; color: #e5e7eb; }
+.admin-sidebar .nav-link { color: #9ca3af; }
+.admin-sidebar .nav-link.active, .admin-sidebar .nav-link:hover { color: #ffffff; background: rgba(255,255,255,0.08); }
+.admin-content { background: #f3f4f6; min-height: 100vh; }
+.admin-card { background:#fff; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.06); padding:18px; }
+.stat { display:flex; align-items:center; gap:12px; }
+.stat .icon { width:40px; height:40px; display:inline-flex; align-items:center; justify-content:center; border-radius:8px; }
+.stat .value { font-size:1.25rem; font-weight:700; }
+
